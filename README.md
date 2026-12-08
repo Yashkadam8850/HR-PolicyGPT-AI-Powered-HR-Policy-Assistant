@@ -1,4 +1,4 @@
-# 🤖 LLM Structured Extraction & Retrieval-Augmented Generation (RAG)
+# 🤖 HR PolicyGPT – AI-Powered HR Policy Assistant
 
 An end-to-end AI project demonstrating **LLM-powered Structured Information Extraction** and **Retrieval-Augmented Generation (RAG)** using **Mistral AI**, **Pydantic**, **Sentence Transformers**, **FAISS**, and **Streamlit**.
 
@@ -10,19 +10,6 @@ An end-to-end AI project demonstrating **LLM-powered Structured Information Extr
 
 📂 **GitHub Repository:**  
 **https://github.com/Yashkadam8850/LLM-Structured-Extraction-and-RAG**
-
----
-# 📸 Application Screenshots
-
-## 🏠 Home Page
-
-![Home Page](image-1.png)
-
----
-
-## 💬 RAG Assistant
-
-![RAG Assistant](image.png)
 
 # 📖 Project Overview
 
